@@ -1,0 +1,10 @@
+{
+  "name": "claude-excel-toolkit",
+  "description": "Excel test dataset batch operation toolkit for QA teams. Supports: image extraction, batch image insertion, batch content filling, column add/delete, cell coloring, conditional coloring, table merge/split, row filtering export, and table overview.",
+  "version": "1.0.0",
+  "author": {
+    "name": "王庆宇"
+  },
+  "repository": "https://github.com/Langxecho/claude-excel-toolkit",
+  "license": "MIT"
+}
